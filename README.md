@@ -27,13 +27,13 @@ the overall framework.
 
 
 ## Visual results on ISIC17 dataset
-![framework](images/isic17.png)
+![framework](images/isic2017.png)
 
 ## Visual results on ISIC18 dataset
-![framework](images/isic18.png)
+![framework](images/isic2018.png)
 
 ## Visual results on Synapse dataset
-![framework](images/synapse.png)
+![framework](images/visual.png)
 
 
 ## Main Environments
