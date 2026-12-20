@@ -73,7 +73,7 @@ The .whl files of causal_conv1d and mamba_ssm could be found here. {[Baidu](http
 
 ### Synapse datasets
 
-- For the Synapse dataset, can be found here {[Baidu](https://pan.baidu.com/s/12ApHVcKtM2pPTqH7bUR1QA?pwd=syih).}
+- For the Synapse dataset, can be found here {[Baidu](https://pan.baidu.com/s/12ApHVcKtM2pPTqH7bUR1QA?pwd=syih)}
 
 - After downloading the datasets, you are supposed to put them into './data/Synapse/', and the file format reference is as follows.
 
