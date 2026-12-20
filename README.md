@@ -1,6 +1,5 @@
-# VM-UNet
-This is the official code repository for "VM-UNet: Vision Mamba UNet for Medical
-Image Segmentation". {[Arxiv Paper](https://arxiv.org/abs/2402.02491)}
+# LAVM-UNet
+This is the official code repository for "LAVM-UNet: a local aggregation–enhanced visual mamba network for medical image segmentation".
 
 ## Abstract
 Medical image segmentation requires capturing global dependencies while pre-
@@ -59,7 +58,7 @@ The .whl files of causal_conv1d and mamba_ssm could be found here. {[Baidu](http
 
 ### Synapse datasets
 
-- For the Synapse dataset, can be found here [Baidu](https://pan.baidu.com/s/12ApHVcKtM2pPTqH7bUR1QA?pwd=syih).
+- For the Synapse dataset, can be found here {[Baidu](https://pan.baidu.com/s/12ApHVcKtM2pPTqH7bUR1QA?pwd=syih).}
 
 - After downloading the datasets, you are supposed to put them into './data/Synapse/', and the file format reference is as follows.
 
@@ -76,7 +75,7 @@ The .whl files of causal_conv1d and mamba_ssm could be found here. {[Baidu](http
 
 ## Prepare the pre_trained weights
 
-- The weights of the pre-trained VMamba could be downloaded from [Baidu](https://pan.baidu.com/s/1ci_YvPPEiUT2bIIK5x8Igw?pwd=wnyy) or [GoogleDrive](https://drive.google.com/drive/folders/1ZJjc7sdyd-6KfI7c8R6rDN8bcTz3QkCx?usp=sharing). After that, the pre-trained weights should be stored in './pretrained_weights/'.
+- The weights of the pre-trained VMamba could be downloaded from [Baidu](https://pan.baidu.com/s/1V6S6T3TOXR4ca8DcxkPnlg?pwd=b58e). After that, the pre-trained weights should be stored in './pretrained_weights/'.
 
 
 
@@ -104,6 +103,6 @@ python train_synapse.py  # Train and test LAVM-UNet on the Synapse dataset.
 
 ## Acknowledgments
 
-- We thank the authors of [VMUNet](https://github.com/JCruan519/VM-UNet), [VMamba](https://github.com/MzeroMiko/VMamba) and [Swin-UNet](https://github.com/HuCaoFighting/Swin-Unet) for their open-source codes.
+- We thank the authors of [VMUNet](https://github.com/JCruan519/VM-UNet) and [VMamba](https://github.com/MzeroMiko/VMamba) for their open-source codes.
 
 
