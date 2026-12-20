@@ -21,6 +21,9 @@ our framework achieves competitive segmentation performance compared with
 CNN-, Transformer-, and Mamba-based methods while maintaining fine-grained structural consistency, validating the effectiveness of the proposed modules and
 the overall framework.
 
+## Code Availability
+The full source code will be released soon.
+
 ## The overall architecture
 ![framework](images/overstructure.png)
 
