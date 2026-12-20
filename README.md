@@ -41,7 +41,7 @@ The .whl files of causal_conv1d and mamba_ssm could be found here. {[Baidu](http
 ## Prepare the dataset
 
 ### ISIC datasets
-- The ISIC17 and ISIC18 datasets, divided into a 7:3 ratio, can be found here {[Baidu](https://pan.baidu.com/s/1Y0YupaH21yDN5uldl7IcZA?pwd=dybm)}. 
+- The ISIC17 and ISIC18 datasets, divided into a 7:3 ratio, can be found here {[Baidu](https://pan.baidu.com/s/1woXXbmL72njMrNxNsqe-7w?pwd=9mve)}. 
 
 - After downloading the datasets, you are supposed to put them into './data/isic17/' and './data/isic18/', and the file format reference is as follows. (take the ISIC17 dataset as an example.)
 
@@ -59,7 +59,7 @@ The .whl files of causal_conv1d and mamba_ssm could be found here. {[Baidu](http
 
 ### Synapse datasets
 
-- For the Synapse dataset, you could follow [Swin-UNet](https://github.com/HuCaoFighting/Swin-Unet) to download the dataset, or you could download them from {[Baidu](https://pan.baidu.com/s/1JCXBfRL9y1cjfJUKtbEhiQ?pwd=9jti)}.
+- For the Synapse dataset, can be found here [Baidu](https://pan.baidu.com/s/12ApHVcKtM2pPTqH7bUR1QA?pwd=syih).
 
 - After downloading the datasets, you are supposed to put them into './data/Synapse/', and the file format reference is as follows.
 
