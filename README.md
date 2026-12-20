@@ -21,6 +21,21 @@ our framework achieves competitive segmentation performance compared with
 CNN-, Transformer-, and Mamba-based methods while maintaining fine-grained structural consistency, validating the effectiveness of the proposed modules and
 the overall framework.
 
+## The overall architecture
+![framework](images/fig2.jpg)
+
+
+
+## Visual results on ISIC17 dataset
+![framework](images/isic17.jpg)
+
+## Visual results on ISIC18 dataset
+![framework](images/isic18.jpg)
+
+## Visual results on Synapse dataset
+![framework](images/synapse.jpg)
+
+
 ## Main Environments
 ```bash
 conda create -n lavmunet python=3.8
