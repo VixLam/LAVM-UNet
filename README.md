@@ -22,18 +22,18 @@ CNN-, Transformer-, and Mamba-based methods while maintaining fine-grained struc
 the overall framework.
 
 ## The overall architecture
-![framework](images/fig2.jpg)
+![framework](images/overstructure.png)
 
 
 
 ## Visual results on ISIC17 dataset
-![framework](images/isic17.jpg)
+![framework](images/isic17.png)
 
 ## Visual results on ISIC18 dataset
-![framework](images/isic18.jpg)
+![framework](images/isic18.png)
 
 ## Visual results on Synapse dataset
-![framework](images/synapse.jpg)
+![framework](images/synapse.png)
 
 
 ## Main Environments
